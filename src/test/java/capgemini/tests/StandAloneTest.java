@@ -22,6 +22,7 @@ public class StandAloneTest {
 	public static void main(String[] args) {
 		
 		String productName = "ZARA COAT 3";
+		String myname = "Gunjan Yeolekar";
 
 		//WebDriverManager.chromedriver().clearDriverCache().setup();
 		WebDriver driver = new ChromeDriver();
